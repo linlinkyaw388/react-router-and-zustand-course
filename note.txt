@@ -1,0 +1,30 @@
+
+.https://reactrouter.com/start/framework/installation
+
+=> Library mode (single page application အတွက်ကောင်းကောင်းတည်ဆောက်လို့ရသည်။)
+
+> Defining routes
+> Navigating routes 
+> custom error element - 404 page
+> Dynamic routes 
+> child routes 
+> NavLink 
+
+
+=> Framework mode 
+
+> sever side rendering - ssr  (sever side - good security, client side )
+> static side generation - static pre-rendering -  ssg (မပြောင်းလဲတဲ့ data တွေအတွက်)
+
+> loader
+> Nested route 
+> layout 
+> prefix 
+> Rendering Strategies
+
+-client loaders
+-action 
+-client action 
+-fetcher 
+-redirect 
+-navigating 
